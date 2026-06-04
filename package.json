@@ -1,0 +1,30 @@
+{
+    "name": "@hydrooj/video-protect",
+    "version": "1.0.0",
+    "description": "Hydro 视频防盗链插件 — 自定义播放器（无下载按钮）+ OSS 流式代理",
+    "keywords": [
+        "hydro",
+        "hydrooj",
+        "video",
+        "protection",
+        "anti-download",
+        "oss"
+    ],
+    "main": "index.ts",
+    "preferUnplugged": true,
+    "repository": "https://github.com/hydro-dev/video-protect",
+    "author": "Hydro Community",
+    "license": "AGPL-3.0-or-later",
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "@aws-sdk/client-s3": "^3.0.0"
+    },
+    "files": [
+        "index.ts",
+        "handler.ts",
+        "locale/",
+        "README.md"
+    ]
+}

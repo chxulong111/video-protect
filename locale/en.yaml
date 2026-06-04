@@ -1,0 +1,7 @@
+video-protect: Video Protect
+video-protect.enabled: Enable video download protection
+video-protect.ossEndpoint: OSS Endpoint
+video-protect.ossBucket: OSS Bucket Name
+video-protect.ossAccessKey: OSS Access Key ID
+video-protect.ossSecretKey: OSS Secret Access Key
+video-protect.ossRegion: OSS Region

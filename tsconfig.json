@@ -1,0 +1,27 @@
+{
+    "include": [
+        "**/*.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist",
+        "public",
+        "frontend"
+    ],
+    "compilerOptions": {
+        "target": "es2022",
+        "lib": ["esnext"],
+        "module": "preserve",
+        "esModuleInterop": true,
+        "moduleResolution": "bundler",
+        "sourceMap": false,
+        "strict": false,
+        "strictBindCallApply": true,
+        "resolveJsonModule": true,
+        "experimentalDecorators": true,
+        "skipLibCheck": true,
+        "rootDir": ".",
+        "baseUrl": ".",
+        "noEmit": true
+    }
+}

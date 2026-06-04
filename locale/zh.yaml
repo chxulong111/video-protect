@@ -1,0 +1,7 @@
+video-protect: 视频保护
+video-protect.enabled: 启用视频下载保护
+video-protect.ossEndpoint: OSS 服务端点
+video-protect.ossBucket: OSS Bucket 名称
+video-protect.ossAccessKey: OSS Access Key ID
+video-protect.ossSecretKey: OSS Secret Access Key
+video-protect.ossRegion: OSS 地域
